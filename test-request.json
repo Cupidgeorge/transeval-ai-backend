@@ -1,0 +1,49 @@
+{
+  "sourceText": "Macau's gaming revenue slowed down month-on-month in June and missed market expectations.",
+  "studentTranslation": "Macau's gambling revenue in June slowed down month-on-month, below market expectations.",
+  "suggestedTranslation": "Macau's gaming revenue in June experienced a month-on-month slowdown and missed market expectations.",
+  "criteria": [
+    {
+      "id": "accuracy_completeness",
+      "label": "Accuracy and Completeness",
+      "description": "Faithfulness to source meaning, no omissions",
+      "enabled": true,
+      "weight": 20
+    },
+    {
+      "id": "use_of_language",
+      "label": "Use of Language",
+      "description": "Correct grammar and natural expression",
+      "enabled": true,
+      "weight": 20
+    },
+    {
+      "id": "mechanics",
+      "label": "Mechanics",
+      "description": "Punctuation, spelling and capitalization",
+      "enabled": true,
+      "weight": 20
+    },
+    {
+      "id": "terminology",
+      "label": "Terminology",
+      "description": "Correct use of specialized terms",
+      "enabled": true,
+      "weight": 20
+    },
+    {
+      "id": "cohesion_coherence",
+      "label": "Cohesion and Coherence",
+      "description": "Logical flow and connectors",
+      "enabled": true,
+      "weight": 10
+    },
+    {
+      "id": "creativity_adaptation",
+      "label": "Creativity/Adaptation",
+      "description": "Audience and cultural adaptation",
+      "enabled": true,
+      "weight": 10
+    }
+  ]
+}
